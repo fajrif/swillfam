@@ -166,7 +166,7 @@ export default function PrivacyPage() {
         effectiveDate="June 18, 2026"
       />
       <LegalDocument
-        contactEmail="privacy@swillfam.com"
+        contactEmail="crm.group@swillgroup.com"
         noticeTitle="Important Notice"
         noticeBody={
           <Fragment key="notice-body">

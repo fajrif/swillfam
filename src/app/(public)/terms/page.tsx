@@ -175,7 +175,7 @@ export default function TermsPage() {
         effectiveDate="June 18, 2026"
       />
       <LegalDocument
-        contactEmail="legal@swillfam.com"
+        contactEmail="crm.group@swillgroup.com"
         noticeTitle="Important Notice"
         noticeBody={
           <Fragment key="notice-body">

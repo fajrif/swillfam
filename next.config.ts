@@ -33,6 +33,7 @@ const PATH_REDIRECTS: [source: string, destination: string][] = [
   ["/category/nightlife", "/venues/nightlife"],
   ["/venues/kilo", "/venues/kilo-jakarta"],
   ["/venues/atsumaru-izakaya", "/venues/lifestyle"],
+  ["/venues/swillhouse", "/venues/theswillhouse"],
 ];
 
 /**
