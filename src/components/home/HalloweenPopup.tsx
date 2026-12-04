@@ -7,9 +7,9 @@ import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle } fr
 import { HALLOWEEN_FLYER, HALLOWEEN_LINK } from "@/lib/campaign";
 
 /**
- * Halloween flyer pop-up, home page only. Opens on every load (nothing is
+ * Campaign flyer pop-up, home page only. Opens on every load (nothing is
  * remembered), with the close button above the flyer; the flyer itself links to
- * the event in a new tab and leaves the pop-up open for the visitor to close.
+ * the ticket site in a new tab and leaves the pop-up open for the visitor to close.
  */
 export function HalloweenPopup() {
   const [open, setOpen] = useState(true);
@@ -25,9 +25,9 @@ export function HalloweenPopup() {
         // (plus the close button) outgrows the screen height.
         className="w-[min(92vw,560px,calc((100dvh_-_6rem)_*_0.8))] max-w-none gap-3 rounded-none border-0 bg-transparent p-0 shadow-none sm:max-w-none"
       >
-        <DialogTitle className="sr-only">Halloween event: The Further</DialogTitle>
+        <DialogTitle className="sr-only">Fairgrounds NY Fest</DialogTitle>
         <DialogDescription className="sr-only">
-          Opens the event page in a new tab.
+          Opens the ticket page in a new tab.
         </DialogDescription>
 
         <div className="flex justify-end">
@@ -42,7 +42,7 @@ export function HalloweenPopup() {
         <a href={HALLOWEEN_LINK} target="_blank" rel="noopener noreferrer" className="block">
           <Image
             src={HALLOWEEN_FLYER}
-            alt="The Further: Halloween at SwillFam. Tap for event details."
+            alt="Fairgrounds NY Fest at SwillFam. Tap for tickets."
             width={1400}
             height={1750}
             sizes="(max-width: 640px) 92vw, 560px"

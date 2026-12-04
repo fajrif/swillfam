@@ -3,14 +3,14 @@
  *
  *   npx tsx scripts/generate-halloween-images.ts
  *
- * The supplied files are print-sized (banner 8000x4500, flyer 4500x5625 - 10 MB).
+ * The supplied files are print-sized (banner 8000x4500, flyer 4500x5625).
  * Decoding that in `sharp` for every size `next/image` asks for is the
  * memory-hungry work that already pushed the Node process past its PM2 cap, so
  * the site uses these WebP derivatives instead and the PNGs stay out of git.
  *
  * Reads (untracked, in public/):
- *   TF_BANNER_SWILLFAM.png   -> public/halloween/banner.webp   2560 px wide
- *   MAIN_FLYER_SWILLFAM.png  -> public/halloween/flyer.webp    1400 px wide
+ *   halloween/nyfest_horizontal.png -> halloween/nyfest-banner.webp  2560 px wide
+ *   halloween/FEED.png              -> halloween/nyfest-flyer.webp   1400 px wide
  */
 import path from "node:path";
 import sharp from "sharp";
@@ -18,8 +18,8 @@ import sharp from "sharp";
 const PUBLIC = path.join(process.cwd(), "public");
 
 const JOBS = [
-  { from: "TF_BANNER_SWILLFAM.png", to: "halloween/banner.webp", width: 2560 },
-  { from: "MAIN_FLYER_SWILLFAM.png", to: "halloween/flyer.webp", width: 1400 },
+  { from: "halloween/nyfest_horizontal.png", to: "halloween/nyfest-banner.webp", width: 2560 },
+  { from: "halloween/FEED.png", to: "halloween/nyfest-flyer.webp", width: 1400 },
 ];
 
 async function main() {

@@ -4,11 +4,14 @@
  * needs a restart (`pm2 restart swillfam --update-env`), not a rebuild.
  */
 
-/** Halloween: static home banner + the flyer pop-up on the home page. */
+/**
+ * `HALLOWEEN_MODE`: static home banner + the flyer pop-up on the home page. The
+ * name is from its first run; it currently carries the Fairgrounds NY Fest art.
+ */
 export const halloweenOn = () => process.env.HALLOWEEN_MODE === "true";
 
-export const HALLOWEEN_BANNER = "/halloween/the-further-banner-swillfam.webp";
-/** Portrait hero art for tall screens (supplied at 1080x1350, used as is). */
-export const HALLOWEEN_MOBILE_BANNER = "/halloween/mobile-banner.jpeg";
-export const HALLOWEEN_FLYER = "/halloween/flyer.webp";
-export const HALLOWEEN_LINK = "https://adecadeofpoppin.com/event/the-further";
+export const HALLOWEEN_BANNER = "/halloween/nyfest-banner.webp";
+/** Art for tall screens. No portrait cut of the banner, so it is shown whole. */
+export const HALLOWEEN_MOBILE_BANNER = HALLOWEEN_BANNER;
+export const HALLOWEEN_FLYER = "/halloween/nyfest-flyer.webp";
+export const HALLOWEEN_LINK = "https://ticket.swillfam.com";
