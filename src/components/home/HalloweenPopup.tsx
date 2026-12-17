@@ -25,7 +25,7 @@ export function HalloweenPopup() {
         // (plus the close button) outgrows the screen height.
         className="w-[min(92vw,560px,calc((100dvh_-_6rem)_*_0.8))] max-w-none gap-3 rounded-none border-0 bg-transparent p-0 shadow-none sm:max-w-none"
       >
-        <DialogTitle className="sr-only">Fairgrounds NY Fest</DialogTitle>
+        <DialogTitle className="sr-only">Fairgrounds NY Fest, Phase 1 lineup</DialogTitle>
         <DialogDescription className="sr-only">
           Opens the ticket page in a new tab.
         </DialogDescription>
@@ -42,7 +42,7 @@ export function HalloweenPopup() {
         <a href={HALLOWEEN_LINK} target="_blank" rel="noopener noreferrer" className="block">
           <Image
             src={HALLOWEEN_FLYER}
-            alt="Fairgrounds NY Fest at SwillFam. Tap for tickets."
+            alt="Fairgrounds NY Fest Phase 1 lineup at SwillFam. Tap for tickets."
             width={1400}
             height={1750}
             sizes="(max-width: 640px) 92vw, 560px"

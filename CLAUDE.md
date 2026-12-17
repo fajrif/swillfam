@@ -322,7 +322,7 @@ of its final day. Three rules, each stated in exactly one place:
 
 `HALLOWEEN_MODE="true"` (server-only, read per request through `halloweenOn()` in `src/lib/campaign.ts`; a
 restart is enough, no rebuild) swaps the home hero's animated background for `public/halloween/nyfest-banner.webp`
-(no headline, copy or featured cards over it) and opens `HalloweenPopup` (links to
+(`fnf-phase1-story.webp` on portrait screens; no headline, copy or featured cards over it) and opens `HalloweenPopup` (links to
 `ticket.swillfam.com`) on the home page only. The art and link live in `src/lib/campaign.ts`. The WebP art is made by `scripts/generate-halloween-images.ts`
 from the print-sized PNGs (kept out of git: decoding 25-36 MP in `sharp` is what blew the PM2 memory cap).
 

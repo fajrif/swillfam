@@ -3,14 +3,20 @@
  *
  *   npx tsx scripts/generate-halloween-images.ts
  *
- * The supplied files are print-sized (banner 8000x4500, flyer 4500x5625).
+ * The supplied files are print-sized (banner 8000x4500, flyer 4500x5625, story 4500x8001).
  * Decoding that in `sharp` for every size `next/image` asks for is the
  * memory-hungry work that already pushed the Node process past its PM2 cap, so
  * the site uses these WebP derivatives instead and the PNGs stay out of git.
  *
  * Reads (untracked, in public/):
- *   halloween/nyfest_horizontal.png -> halloween/nyfest-banner.webp  2560 px wide
- *   halloween/FEED.png              -> halloween/nyfest-flyer.webp   1400 px wide
+ *   halloween/FNF_PHASE1_STORY.png  -> halloween/fnf-phase1-story.webp   1440 px wide (mobile hero)
+ *   halloween/FNF_PHASE1.png        -> halloween/fnf-phase1-flyer.webp   1400 px wide (pop-up)
+ *
+ * The desktop hero, halloween/nyfest-banner.webp (2560 px wide, from the 8000x4500
+ * nyfest_horizontal.png), is committed as is; its source PNG is no longer kept here.
+ *
+ * A replaced image gets a new file name: next/image caches for 30 days, so
+ * overwriting a file in place would keep serving the old art.
  */
 import path from "node:path";
 import sharp from "sharp";
@@ -18,8 +24,8 @@ import sharp from "sharp";
 const PUBLIC = path.join(process.cwd(), "public");
 
 const JOBS = [
-  { from: "halloween/nyfest_horizontal.png", to: "halloween/nyfest-banner.webp", width: 2560 },
-  { from: "halloween/FEED.png", to: "halloween/nyfest-flyer.webp", width: 1400 },
+  { from: "halloween/FNF_PHASE1_STORY.png", to: "halloween/fnf-phase1-story.webp", width: 1440 },
+  { from: "halloween/FNF_PHASE1.png", to: "halloween/fnf-phase1-flyer.webp", width: 1400 },
 ];
 
 async function main() {

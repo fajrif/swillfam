@@ -11,7 +11,7 @@
 export const halloweenOn = () => process.env.HALLOWEEN_MODE === "true";
 
 export const HALLOWEEN_BANNER = "/halloween/nyfest-banner.webp";
-/** Art for tall screens. No portrait cut of the banner, so it is shown whole. */
-export const HALLOWEEN_MOBILE_BANNER = HALLOWEEN_BANNER;
-export const HALLOWEEN_FLYER = "/halloween/nyfest-flyer.webp";
+/** Portrait (9:16) hero art for tall screens; shown whole over a blurred copy of itself. */
+export const HALLOWEEN_MOBILE_BANNER = "/halloween/fnf-phase1-story.webp";
+export const HALLOWEEN_FLYER = "/halloween/fnf-phase1-flyer.webp";
 export const HALLOWEEN_LINK = "https://ticket.swillfam.com";
